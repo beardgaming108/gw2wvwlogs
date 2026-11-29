@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261128-170328-05am",
+      "title": "Beard Follicles",
+      "commanders": [
+        "Beard Follicles"
+      ],
+      "guild": {
+        "id": "9E5A4F68-9C53-4C23-8C69-1918E2F2CFC1",
+        "name": "Lurk In Absolute Darkness",
+        "tag": "Nite"
+      },
+      "dateStart": "2026-11-29T01:03:28.000Z",
+      "dateEnd": "2026-11-29T01:37:39.067Z",
+      "dateLabel": "11/28/2026, 5:03:28 PM - 11/28/2026, 5:37:39 PM",
+      "url": "https://beardgaming108.github.io/gw2wvwlogs/?report=20261128-170328-05am",
+      "publishedBy": "beardgaming108",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 28,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 24,
+        "avgEnemySize": 36
+      }
+    },
+    {
       "id": "20261127-181540-f8kv",
       "title": "Beard Follicles",
       "commanders": [
