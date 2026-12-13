@@ -5,9 +5,43 @@
   "glassSurfaces": true,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261212-170906-848o",
+      "title": "Get Mesmorized",
+      "commanders": [
+        "Get Mesmorized"
+      ],
+      "guild": {
+        "id": "9E5A4F68-9C53-4C23-8C69-1918E2F2CFC1",
+        "name": "Lurk In Absolute Darkness",
+        "tag": "Nite"
+      },
+      "dateStart": "2026-12-13T01:09:06.000Z",
+      "dateEnd": "2026-12-13T01:55:39.645Z",
+      "dateLabel": "12/12/2026, 5:09:06 PM - 12/12/2026, 5:55:39 PM",
+      "url": "https://beardgaming108.github.io/gw2wvwlogs/?report=20261212-170906-848o",
+      "publishedBy": "beardgaming108",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 38,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 3,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 22,
+        "avgEnemySize": 21
+      }
+    },
     {
       "id": "20261128-170328-05am",
       "title": "Beard Follicles",
