@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261218-181141-tj1p",
+      "title": "Get Mesmorized",
+      "commanders": [
+        "Get Mesmorized"
+      ],
+      "guild": {
+        "id": "9E5A4F68-9C53-4C23-8C69-1918E2F2CFC1",
+        "name": "Lurk In Absolute Darkness",
+        "tag": "Nite"
+      },
+      "dateStart": "2026-12-19T02:11:41.000Z",
+      "dateEnd": "2026-12-19T03:10:58.121Z",
+      "dateLabel": "12/18/2026, 6:11:41 PM - 12/18/2026, 7:10:58 PM",
+      "url": "https://beardgaming108.github.io/gw2wvwlogs/?report=20261218-181141-tj1p",
+      "publishedBy": "beardgaming108",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 31,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 37,
+        "avgEnemySize": 29
+      }
+    },
+    {
       "id": "20261213-170812-qwcb",
       "title": "Get Mesmorized",
       "commanders": [
